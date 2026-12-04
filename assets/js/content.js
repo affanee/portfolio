@@ -352,7 +352,7 @@ const CONTENT = {
       id: "crewbloom-revops",
       company: "CrewBloom",
       role: "RevOps Manager, then GTM Operations Manager",
-      period: "Nov 2024 to Jun 2026",
+      period: "Nov 2024 to now",
       // "industry" is the one shown on the card. Add "industries" to make a case
       // study appear under more than one filter.
       industry: "B2B SaaS",
